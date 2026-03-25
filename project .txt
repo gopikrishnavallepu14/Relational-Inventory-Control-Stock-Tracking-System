@@ -1,0 +1,50 @@
+FULL STACK APPLICATION DEVELOPMENT
+Project Title: Relational Inventory Control & Stock Tracking System
+Tech Stack: HTML, CSS, JavaScript, MySQL
+
+RUN IN VS CODE TERMINAL
+1. Go to project folder:
+   cd "c:\Users\HP\Desktop\full stack"
+2. Install dependencies (first time only):
+   npm install
+3. Start backend:
+   npm start
+   (or for auto-reload: npm run dev)
+4. Open in browser:
+   http://localhost:3000/login.html
+
+MYSQL REQUIREMENT
+1. Start MySQL from Windows Services.
+2. Ensure port 3306 is free for your selected MySQL instance.
+
+LOGIN
+username: admin
+password: admin123
+
+MYSQL WORKBENCH CHECK QUERIES
+SELECT * FROM transactions;
+SELECT * FROM products;
+
+STOCK TRANSACTION DEMO
+1. Select product: Laptop
+2. Quantity: 5
+3. Remarks: Supplier delivery
+4. Click: Stock IN
+
+1. Select product: Laptop
+2. Quantity: 5
+3. Remarks: Customer purchase
+4. Click: Stock OUT
+
+SAMPLE PRODUCTS TO ADD
+Product_Name            Category          Total_Price  Single_Price
+Dell 24 Monitor         Electronics       180000       30
+HP Keyboard             Accessories       45000        150
+Logitech Mouse          Accessories       52500        175
+A4 Paper Ream           Office Supplies   32000        400
+USB-C Cable             Cables            24000        200
+External HDD 1TB        Storage           150000       50
+Wireless Router         Networking        99000        45
+Office Chair            Furniture         210000       35
+Power Extension Board   Electrical        30000        100
+Webcam 1080p            Electronics       84000        60

@@ -1,0 +1,36 @@
+CREATE DATABASE inventory_db;
+USE inventory_db;
+
+CREATE TABLE products (
+    product_id INT AUTO_INCREMENT PRIMARY KEY,
+    product_name VARCHAR(100),
+    category VARCHAR(50),
+    price DECIMAL(10,2),
+    stock_quantity INT
+);
+
+CREATE TABLE transactions (
+    transaction_id INT AUTO_INCREMENT PRIMARY KEY,
+    product_id INT,
+    type ENUM('IN','OUT'),
+    quantity INT,
+    date TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    remarks VARCHAR(150),
+    FOREIGN KEY (product_id) REFERENCES products(product_id)
+);
+
+CREATE TABLE users (
+    user_id INT AUTO_INCREMENT PRIMARY KEY,
+    username VARCHAR(50) UNIQUE,
+    password VARCHAR(255)
+);
+
+-- Default admin login
+-- username: admin
+-- password: admin123
+INSERT INTO users (username, password)
+VALUES ('admin', '$2b$10$3DD48UTuaKICezXJS3F9/epF0CdR54WeiAGtVt4d.68E/dacnNCpi');
+
+SELECT * FROM users;
+SELECT * FROM products;
+SELECT * FROM transactions;

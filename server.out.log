@@ -1,0 +1,4 @@
+Server running on http://localhost:3000
+LOGIN request body: { username: 'admin', password: 'admin123' }
+Connected to MySQL Database
+LOGIN request body: { username: 'admin', password: 'admin123' }
